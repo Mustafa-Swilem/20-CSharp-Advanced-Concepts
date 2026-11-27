@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Delegates_MulticastLogger_ScreenAndFile", "Delegates_MulticastLogger_ScreenAndFile\Delegates_MulticastLogger_ScreenAndFile.csproj", "{F41F58A4-B949-4290-B062-2847230EDE13}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F41F58A4-B949-4290-B062-2847230EDE13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F41F58A4-B949-4290-B062-2847230EDE13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F41F58A4-B949-4290-B062-2847230EDE13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F41F58A4-B949-4290-B062-2847230EDE13}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A8CAC804-A66E-44CA-9261-034CDA95A32B}
+	EndGlobalSection
+EndGlobal
